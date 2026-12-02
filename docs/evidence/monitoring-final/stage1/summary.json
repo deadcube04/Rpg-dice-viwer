@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "stage": 1,
+  "status": "prepared_awaiting_manual_validation",
+  "created_at_utc": "2026-11-23T18:08:14.280172+00:00",
+  "human_validation": "pending",
+  "next_stage_authorized": false,
+  "inference_requests_sent": 0,
+  "seed": 42,
+  "selection_version": "sha256-group-round-robin-v1",
+  "release_id": "v1-initial-20261117-r3",
+  "training_run_id": "v1-e1-20261117T175200Z",
+  "dataset_version": "v1-20261117-7b23477513de",
+  "pool_intersections": {
+    "image_id": 0,
+    "group_id": 0,
+    "prepared_image_sha256": 0,
+    "pixel_sha256": 0
+  },
+  "selected_intersections": {
+    "image_id": 0,
+    "group_id": 0,
+    "prepared_image_sha256": 0,
+    "pixel_sha256": 0
+  },
+  "e2_inputs_read_or_selected": false,
+  "datasets": {
+    "reference": {
+      "images": 100,
+      "pool_images": 3846,
+      "groups": 40,
+      "pool_groups": 40,
+      "unique_byte_hashes": 100,
+      "unique_source_pixel_hashes": 100,
+      "same_bytes_as_training_view": 100,
+      "groups_counts": {
+        "group-000395c5142f061fe97ea809": 3,
+        "group-00439d0ae02de6c5913d5e3f": 3,
+        "group-0044b500a898089672a9c34b": 3,
+        "group-0045f4a189fd1ef6222aadbc": 4,
+        "group-0070cd08488c7017d5b35862": 3,
+        "group-00ba6c11967247668c10f9bb": 3,
+        "group-01123faeba9e39547bd38d21": 4,
+        "group-0174fdc6d6564bfdc1fdfe3a": 4,
+        "group-01affcf027f390167ed9ec31": 3,
+        "group-02047b016ae80a3c84f10b02": 3,
+        "group-0267ae6d9f49f31637ef2de9": 4,
+        "group-02f7e8279aaac0f6157bf2c7": 3,
+        "group-03a29e334c79c3c3a929aecc": 3,
+        "group-0421c8ba83fd9a599d85e533": 3,
+        "group-04bf0aa6b5526e1abf3109b1": 3,
+        "group-05fccba1a269381d5e2bfd54": 4,
+        "group-0a11c70c6d782f526e143072": 3,
+        "group-0b18052ef032e746c7266274": 4,
+        "group-0e2d51a004942f331a02276c": 1,
+        "group-0eeedbad1d6a3205e0939a23": 4,
+        "group-10d8efe851a386428feccedc": 4,
+        "group-128c881a029c9a317e34e949": 1,
+        "group-1678034ac29ab0b3799bcf4b": 3,
+        "group-2282d0c4256d1aa77a50c5d3": 1,
+        "group-2a1530f92e9eca830a8b4bb5": 3,
+        "group-333478995214d391e3d41443": 3,
+        "group-3a5df3cc2e768bd0d4665b26": 1,
+        "group-3b1bb374166a2c73d4c927d4": 2,
+        "group-484ec85d66efdf0a9ad6c915": 3,
+        "group-5826f06eba042742f87f1817": 4,
+        "group-5981b072e75d09dbad4ec5f1": 1,
+        "group-690ff63012062b03b90e82f7": 1,
+        "group-6ff416af0fa5846b4e3b1b07": 1,
+        "group-7d36611f905c2a29565c7aab": 1,
+        "group-80dfe0b6e59bf732212dd600": 1,
+        "group-946ed3b475f7a07aba3306ef": 1,
+        "group-e37c555c0ae730267e8b37ec": 1,
+        "group-e83f35a3ceb733c86ec303f3": 1,
+        "group-fa39fcdc6fb5ed89adb66933": 1,
+        "group-fe9f5a884c4dbe105f805a8e": 1
+      },
+      "source_counts": {
+        "data": 9,
+        "roboflow/dd-dice-detection": 16,
+        "roboflow/dice-number-detection": 75
+      },
+      "annotated_type_counts": {
+        "d10": 12,
+        "d10_tens": 7,
+        "d12": 11,
+        "d20": 44,
+        "d4": 5,
+        "d6": 13,
+        "d8": 8
+      },
+      "annotated_instance_count_distribution": {
+        "1": 100
+      },
+      "width_range": [
+        416,
+        3024
+      ],
+      "height_range": [
+        248,
+        3024
+      ],
+      "total_bytes": 36877491
+    },
+    "production": {
+      "images": 100,
+      "pool_images": 969,
+      "groups": 33,
+      "pool_groups": 33,
+      "unique_byte_hashes": 100,
+      "unique_source_pixel_hashes": 100,
+      "same_bytes_as_training_view": 100,
+      "groups_counts": {
+        "group-000a431725b0ee2e06033d4c": 5,
+        "group-00eb4c8feba7ad06edc12986": 5,
+        "group-01d3098ece7abe731629e7fb": 6,
+        "group-04067c85dfc5024de141757c": 6,
+        "group-044a3578d35dedff30bbcaac": 6,
+        "group-097d37d79452ea9542e31672": 6,
+        "group-0d329f29185ec0c460486cc5": 5,
+        "group-0d61ded8b230dddeed5a64b0": 1,
+        "group-0f3c18af845e4542b93881d8": 1,
+        "group-0fea9a0ee38be03fd5ebde41": 6,
+        "group-10f9ec511586989058fe90f3": 6,
+        "group-1432e1fc42c3894f1ef6545d": 6,
+        "group-156b1011e765fb881d75641c": 4,
+        "group-1628d0778a30391bcd54bca9": 1,
+        "group-1c1f1e2f3fb208c49260c6f4": 5,
+        "group-1e725e2c25f88f0dc0822304": 1,
+        "group-20c150a7c67a11214ef83ddf": 1,
+        "group-259dee5ae6598539c00f1eba": 3,
+        "group-2fd14900c8af846f48d3fd18": 5,
+        "group-334d70481e63aec2487d42db": 1,
+        "group-47a2fe2149390ac62009169a": 4,
+        "group-759c4951ad2740b328ca6819": 1,
+        "group-83d1962716b4544e3358f3c9": 1,
+        "group-89df30fa59f639fd20f95a72": 4,
+        "group-9a1a8e5f5caea184c650bbcf": 1,
+        "group-a3404c6949e0eac1d5dcce13": 1,
+        "group-a598118157c1bb73f9c02fff": 1,
+        "group-b489a143830525f2e8ee4db6": 2,
+        "group-c2a6238fd3abf46a71c254d0": 1,
+        "group-c4b1da95a81f8369ad20a137": 1,
+        "group-d19cf225a7d760a275c029a8": 1,
+        "group-dd0e05701fa6312dbb1fca57": 1,
+        "group-ea16e13e0ecd9149c00f489c": 1
+      },
+      "source_counts": {
+        "data": 9,
+        "roboflow/dd-dice-detection": 8,
+        "roboflow/dice-number-detection": 83
+      },
+      "annotated_type_counts": {
+        "d10": 18,
+        "d10_tens": 9,
+        "d12": 6,
+        "d20": 41,
+        "d4": 3,
+        "d6": 14,
+        "d8": 8,
+        "unknown": 1
+      },
+      "annotated_instance_count_distribution": {
+        "1": 100
+      },
+      "width_range": [
+        457,
+        3024
+      ],
+      "height_range": [
+        480,
+        3024
+      ],
+      "total_bytes": 82008776
+    }
+  },
+  "limitations": [
+    "Validation replay is a proxy for production, not a fresh or independent generalization evaluation.",
+    "The group-balanced subset intentionally favors group diversity over preserving original image frequencies.",
+    "Images within a group can be related; 100 images are not 100 independent capture groups.",
+    "The available train/val pools contain single-die scenes; they do not represent the full multi-die workload.",
+    "A constant or low-variation detected-count distribution is a valid possible result; no drift is required.",
+    "Labels shown in the review are dataset annotations, not fresh predictions.",
+    "No E2 images are selected or decoded; existing train/val partition provenance is reused.",
+    "Human visual validation is required before load-generator work or new inference."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "analysis_version": "monitoring-statistics-v1",
+  "created_at_utc": "2026-11-24T03:02:38.055242+00:00",
+  "collection_manifest_sha256": "490d73dc58622bd9367e982f2ca6ed00fef1793dc2f30366c30b55898cf5184b",
+  "files": {
+    "ecdf.csv": "b25027b1a16b442b3e44d59876ee20074cdfb6fffcf91991cf18c6a71eb67242",
+    "latency.csv": "d2c54449c34c572cd2fe12e4dce330663f2975ec89988318f6093cf26421306e",
+    "observations.csv": "2855fe99b3c1a69562879e787cd4e97ed42e2bde83c0f2498e88cdb665c3ad68",
+    "observations.jsonl": "d64de588ab5e861c867f629a833fec7289b8779acee520ab78832e715af86214",
+    "psi.csv": "38eaf5266024ac9fc11605b6d091be58f307a4324be50aee1b23c166c725acd9",
+    "results.json": "782906e41a9fec8f7f491826ce61a00e737442e5eb6954023cf9aa94a3c72b03"
+  },
+  "source_files": {
+    "src/dice_viewer/monitoring/records.py": "f41baebe55bc9bc5e56f2dddcaddb5bd372fa7298761685fac3d2ea47051435c",
+    "src/dice_viewer/monitoring/latency.py": "b67e9a21dd06c41f19554d474cd12f66aad38357a2e2f44ba813898bcfef1e0a",
+    "src/dice_viewer/monitoring/drift.py": "c91a3fd0b1d443f9fe7b2f393ca0e09e64f2e9aa1ac2b107bad854d772914e54",
+    "src/dice_viewer/monitoring/report.py": "c11e9f66d68ecc7db45085adb2d61fda8d738df6fab2ef630c85ed1fe5351651",
+    "tools/analyze.py": "a78c383bd62d60e982b655945960dc293b91759d359abe9fa5ec63d70ff5106e"
+  },
+  "note": "Integrity snapshot, not a signature or manual approval. Excludes itself."
+}

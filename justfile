@@ -58,3 +58,26 @@ observe-logs project="dice-observability":
 
 observe-stop project="dice-observability":
     {{python}} tools/observe.py stop --project "{{project}}"
+
+# Final monitoring delivery: isolated preparation, offline analysis and dashboard.
+monitoring-prepare:
+    uv run --project analysis --locked python tools/monitoring.py prepare --config config/monitoring-final.json
+
+monitoring-verify:
+    {{python}} tools/collection.py verify --directory docs/evidence/monitoring-final/stage3
+    {{python}} tools/analyze.py verify --collection docs/evidence/monitoring-final/stage3 --directory docs/evidence/monitoring-final/stage4
+
+monitoring-load dataset output port="25000":
+    {{python}} tools/load.py --manifest "data/monitoring/final-v1/{{dataset}}-load.json" --selection all --dataset-id "{{dataset}}" --output "{{output}}" --requests 100 --seed 42 --concurrency 1 --warmup 1 --timeout 45 --expected-device cpu --base-url "http://127.0.0.1:{{port}}"
+
+monitoring-capture runs output:
+    {{python}} tools/collection.py capture --runs "{{runs}}" --logs logs/recognition/dice-observability --output "{{output}}"
+
+monitoring-analyze output:
+    {{python}} tools/analyze.py run --collection docs/evidence/monitoring-final/stage3 --output "{{output}}"
+
+monitoring-figures output report date:
+    uv run --project analysis --locked python tools/figures.py run --collection docs/evidence/monitoring-final/stage3 --analysis docs/evidence/monitoring-final/stage4 --output "{{output}}" --report "{{report}}" --report-date "{{date}}"
+
+monitoring-dashboard port="8501":
+    uv run --project dashboard --locked python -m streamlit run dashboard/monitoring.py --server.address 127.0.0.1 --server.port {{port}} --browser.gatherUsageStats false

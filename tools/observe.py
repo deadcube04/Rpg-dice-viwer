@@ -25,7 +25,9 @@ def verify_overlay(root, release):
             raise ValueError('Approved scientific overlay source is missing')
     for path in package.rglob('*.py'):
         relative=path.relative_to(root).as_posix()
-        if 'recognition' in path.relative_to(package).parts:
+        if path.relative_to(package).parts[0] in ('recognition', 'monitoring'):
+            # Offline monitoring is application code, not a scientific dependency.
+            # Scientific data/models/evaluation/training modules stay hash-checked.
             continue
         if path == package/'__init__.py':
             body=ast.parse(path.read_text(encoding='utf-8')).body

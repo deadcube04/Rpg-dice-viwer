@@ -1,0 +1,72 @@
+{
+  "schema_version": 2,
+  "collector_version": "client-http-body-read-v2",
+  "run_id": "477576a021ce46b29258a4116c021fac",
+  "dataset_id": "stage2-preview",
+  "selection": "all",
+  "created_at_utc": "2026-11-24T01:49:13.464049+00:00",
+  "target": "http://127.0.0.1:25000/v1/recognize",
+  "seed": 42,
+  "requests": 6,
+  "warmup": 1,
+  "concurrency": 1,
+  "timeout_seconds": 45.0,
+  "timeout_scope": "socket_io_not_total_deadline",
+  "input_manifest_sha256": "2d7493fcf0a2b87f40cfc1a257fab432a2e3b67f33f076915dd082a80a3671cc",
+  "inputs": [
+    {
+      "sha256": "3faadc40aef083615b41e1a21046f2a2c678a09521d67420bada99ef06e770a9",
+      "bytes": 185508,
+      "content_type": "image/png",
+      "input_id": "98a23ebb1e8ec894c15fa3dc",
+      "manifest_sequence": 2
+    },
+    {
+      "sha256": "742f3f293a290465ea4023d38224377d3fc962fc9d19b796d1329d0ed8ca41fe",
+      "bytes": 221534,
+      "content_type": "image/png",
+      "input_id": "1432e1fc42c3894f1ef6545d",
+      "manifest_sequence": 5
+    },
+    {
+      "sha256": "8443453dfc14ff2024a4493c571ffa13eee431f618a0349f8dde896ed5b60b7f",
+      "bytes": 176154,
+      "content_type": "image/png",
+      "input_id": "89583242d42bea4ec0c335cd",
+      "manifest_sequence": 3
+    },
+    {
+      "sha256": "bb273499000741a509faea61e03abcecc6ccf773f5429d981c792593e172a668",
+      "bytes": 7401013,
+      "content_type": "image/png",
+      "input_id": "e0665829aa998d52e7e7e21c",
+      "manifest_sequence": 4
+    },
+    {
+      "sha256": "bed842a46a46857770b0643ae5cf4fe546cef052165492cd6ae3734b35a7d51b",
+      "bytes": 214795,
+      "content_type": "image/png",
+      "input_id": "d4cfd95409b3fb198663c18d",
+      "manifest_sequence": 6
+    },
+    {
+      "sha256": "d1f9bc91ca5995e901317f97e553e50aae9f8fe2f3a30976b00dadeae2519d7c",
+      "bytes": 320515,
+      "content_type": "image/png",
+      "input_id": "aaea3a07c46b700ba7ba30b0",
+      "manifest_sequence": 1
+    }
+  ],
+  "python": "3.11.9",
+  "retries": 0,
+  "redirects": false,
+  "expected_device": "cpu",
+  "device_verified_by_client": false,
+  "plan_only": false,
+  "latency_scope": "send_until_body_read_before_parse",
+  "response_storage": "complete_known_contract_only; other bodies omitted with hash/status",
+  "source_sha256": {
+    "load.py": "47a3efe42fa43f92c01e4d143d2c97b4acac323f2c22c57c59dec7ba68213f2e",
+    "load_response.py": "bb4820f3e41dd3cc492f4a4d59213508a40663bf3e4529a22547136523ff3090"
+  }
+}

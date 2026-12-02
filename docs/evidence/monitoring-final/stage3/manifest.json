@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "stage": 3,
+  "captured_at_utc": "2026-11-24T02:43:06.727796+00:00",
+  "files": {
+    "api-after.txt": "699b887ffb59475198904ddcc52335d5af57e65d3022e4111ce48fc5d72e5b23",
+    "api-before.txt": "699b887ffb59475198904ddcc52335d5af57e65d3022e4111ce48fc5d72e5b23",
+    "collection-start.json": "70fa76eb73c2a0614bdd97a1424c63e9ea7ab8642377270b9ed2bbf886ba2e99",
+    "datasets/data-freeze.json": "b9a363cea31f3fe54aaf4c5cc0b6ae907afc44d031922f41e2b09adca15426bd",
+    "datasets/production-load.json": "5cda0a1280589d02dd244c9e75571d885dae079f7a5ef76630334ddadcc4147e",
+    "datasets/production.json": "a102c4dc558f8fe9f05d9474d47d56d0fd1e00ed450d20cb4eafd919661f2537",
+    "datasets/protocol.json": "6426fd52d8950267c343cb7df8fd01bb94824ea1e697fb8015e0d995d6ad53f4",
+    "datasets/reference-load.json": "1d5ebf7696dd3f0b0fac2287a03bdb2dc429a09ff6099929b933e88287483e3b",
+    "datasets/reference.json": "0fd4fc2fada9a717a5258c494d3cff1bfce3886d2ae6737d8d23f583712f9a70",
+    "log-capture.json": "03c2dacf3e6b9982f85e3f1049da944b7e60f707dbbd2e1f1ce269ab820b26dd",
+    "production/attempts.jsonl": "0b9689f40a939e0870aa40bd72f21c74edac0b1da3671ccc7801d5967f5ec28c",
+    "production/plan.json": "a8d54f931125dc11695ffcac09f05a4bdf316bcc34e53b543637fcf3c4e20161",
+    "production/responses.jsonl": "32d8e51f3b147101caf764ee16828f362e25d7284e55bd2c0ecb68c79a03d4ed",
+    "production/run.json": "dfc95c13ea491f315df42ef8e9225175d23c7f8edd97e0b561da8692c47fd2b3",
+    "production/summary.json": "64350491fd10f95f2e4ac4043f0ca1761b90f2e7b3f4c54df0c97512379be8ea",
+    "provenance/release.json": "ebdced78f7bc3847261794bbe6abf0f8eed9e5a08304e7d9d964dcab15d9e4ac",
+    "reference/attempts.jsonl": "cf318925d4773146fee682e7ce39337153a498c9957e4c2459a8c36c4bfe0b71",
+    "reference/plan.json": "c066cf4439f280a0771b84e12c382a17f5328f16fcf8832f6b4cd3f25f9d09e8",
+    "reference/responses.jsonl": "2532226d945e3907e2c92b2ae6548014115774f98b36e5a333cfdf7f1ab337c6",
+    "reference/run.json": "7452625a3e2ac4940c4221701903904e43f432f3d0bdace7e951a13fa3ae0c55",
+    "reference/summary.json": "803ea5b6935dcd6739723f34ae64184f8247820766b75b610b97c93b2b849208",
+    "server/segment-002.jsonl": "903891e2ce9481da079fd9f96df02961d2bfc6303b7807181918b7aeed24f048",
+    "validation.json": "37a551c56e6a594b7ffb1ca6edfffa4b0a3811d254595fab0e53fcdd6335759d"
+  },
+  "source_files": {
+    "src/dice_viewer/monitoring/collection.py": "cf50f690fed3e4a2ba4f337de42483bcbd3baa8b0674931714ae996730e5a333",
+    "tools/collection.py": "713f625055e24a2e1f9c57aab8a2301a338b6936607e2dc28ed1096cec2cd88f"
+  },
+  "note": "Integrity manifest, not a signature or human approval. Excludes itself."
+}

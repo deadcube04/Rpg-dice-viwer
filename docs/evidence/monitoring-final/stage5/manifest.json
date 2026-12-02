@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "figure_version": "monitoring-figures-v1",
+  "created_at_utc": "2026-11-26T14:52:04.113648+00:00",
+  "report_date": "2026-11-26",
+  "manual_validation": "pending",
+  "stage6_authorized": false,
+  "collection_manifest_sha256": "490d73dc58622bd9367e982f2ca6ed00fef1793dc2f30366c30b55898cf5184b",
+  "analysis_manifest_sha256": "e8d265646a8c7e8ac12e20db1277d89624fcc4a3b18b47d6fc654ebec408ab88",
+  "report": {
+    "path": "docs/reports/monitoring-final/RELATORIO_FINAL_MLOPS.md",
+    "sha256": "74769151d6195203223bb6a824ef223f5b654d9d167cd4f9b632da13b79ae8a9"
+  },
+  "files": {
+    "brightness-ecdf.png": "daea7e6593273b8ec6a10041093dba468ac142cf2b25d24e43693c858fcb689f",
+    "brightness-ecdf.svg": "804fc903e12800eb0242dbdb49b9d503a014ded22909e582eadd806a8eca9b2d",
+    "count-psi.png": "1fd9170ffca14ead36664f4310d12168d02475a3f1b1cf855148c89b32c0ac58",
+    "count-psi.svg": "afaf587ae9102d356117b02c67d775f3aaf28a37527cdfed96d7293596f94101",
+    "figures.json": "6a9adca29ae0e206a01e48b3f4eb5d996ae126688033d8164fb0d55726af5894",
+    "latency-boxplot.png": "5579838ea49a7b19c5b3cbc5aa4fa96a185296831549f2b0c57d023db031967b",
+    "latency-boxplot.svg": "3020d0e2e373bbc83b2e5bc4bff0f5795f4dfa02b71a6c6bab908963bd49f3f3",
+    "latency-violin.png": "151832a67daee7319944202dddc38055cd44b42347e72fba65e028feea631bb4",
+    "latency-violin.svg": "670a479c8410d50cbf5f074397737da1bc2ec278d8cfcdff4eb0bb8f0eb6dd65"
+  },
+  "source_files": {
+    "src/dice_viewer/monitoring/plots.py": "b9da7a3ca2dfed66a9b6f63537be1d80b4f119102a61a03e17c6bb5d7efbdf16",
+    "src/dice_viewer/monitoring/publication.py": "e7f789c3c4185d95724c7765521dd101cb5e0279a1061802c1032c043bc48247",
+    "tools/figures.py": "839291f5cd4336adf9772b5985403505826ac0c30e3dab35c4589e58ad2a69e0",
+    "analysis/pyproject.toml": "9ebbf5043e4ac249bd8bac15e4970f94155fc3a77fb8bc6c215a3526c124cd5b",
+    "analysis/uv.lock": "ab7c250a8bda2cc72a794a01f68ded75467fa0fd1929ec4f09a5f4fd8d789674"
+  },
+  "environment": {
+    "python": "3.11.9",
+    "packages": {
+      "contourpy": "1.3.3",
+      "cycler": "0.12.1",
+      "fonttools": "4.66.1",
+      "kiwisolver": "1.5.1",
+      "matplotlib": "3.11.2",
+      "numpy": "2.4.6",
+      "packaging": "26.3",
+      "pillow": "12.3.0",
+      "pyparsing": "3.3.3",
+      "python-dateutil": "2.9.0.post0",
+      "six": "1.17.0"
+    },
+    "backend": "Agg"
+  },
+  "png_dpi": 220,
+  "note": "Integrity snapshot, not human approval. Image hashes check stored files; geometry is independently reconstructed from the shared core."
+}

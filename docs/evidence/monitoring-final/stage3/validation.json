@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "stage": 3,
+  "status": "ok",
+  "manual_validation": "pending",
+  "stage4_authorized": false,
+  "collection_order": [
+    "reference",
+    "production"
+  ],
+  "datasets": {
+    "reference": {
+      "run_id": "67ace958ec714c40ac8cd57402d26b50",
+      "measured_attempts": 100,
+      "warmup_attempts": 1,
+      "unique_inputs": 100,
+      "http_status_counts": {
+        "200": 98,
+        "404": 2
+      },
+      "domain_status_counts": {
+        "ok": 35,
+        "needs_review": 63,
+        "no_candidates": 2
+      },
+      "reconciled_measured_requests": 100,
+      "eligible_brightness": 100,
+      "eligible_dices_count": 100,
+      "latency_samples": 100,
+      "first_attempt_utc": "2026-11-24T02:37:05.675020+00:00",
+      "last_attempt_start_utc": "2026-11-24T02:37:56.086001+00:00",
+      "run_wall_seconds": 50.68134500004817,
+      "client_error_counts": {}
+    },
+    "production": {
+      "run_id": "faa40d2198f0457b94e80f976d3e413d",
+      "measured_attempts": 100,
+      "warmup_attempts": 1,
+      "unique_inputs": 100,
+      "http_status_counts": {
+        "404": 10,
+        "200": 90
+      },
+      "domain_status_counts": {
+        "no_candidates": 10,
+        "needs_review": 81,
+        "ok": 9
+      },
+      "reconciled_measured_requests": 100,
+      "eligible_brightness": 100,
+      "eligible_dices_count": 100,
+      "latency_samples": 100,
+      "first_attempt_utc": "2026-11-24T02:38:44.875610+00:00",
+      "last_attempt_start_utc": "2026-11-24T02:39:53.950068+00:00",
+      "run_wall_seconds": 69.46648159995675,
+      "client_error_counts": {}
+    }
+  },
+  "unique_request_ids_including_warmup": 202,
+  "server_event_counts": {
+    "request": 202,
+    "die": 214
+  },
+  "single_model_version": true,
+  "model_versions": [
+    {
+      "classifier": "v1-e1-20261117T175200Z-classifier",
+      "detector": "v1-e1-20261117T175200Z-detector",
+      "labels": "9e33e82cc029d6f1a96597d11508ad5db05065779332a5bfaa45ba70c6612af7",
+      "preprocessing": "body-margin10-letterbox224-imagenet-v1"
+    }
+  ],
+  "same_api_container_and_restart_state": true,
+  "issues": [],
+  "note": "Counts and reconciliation only. No KS, PSI, plots or new statistical interpretation were produced in stage 3."
+}

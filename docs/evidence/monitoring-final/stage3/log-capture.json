@@ -1,0 +1,23 @@
+{
+  "captured_at_utc": "2026-11-24T02:43:06.727796+00:00",
+  "source_segments": [
+    {
+      "source_segment": "recognition.20261118T210200.124548Z.e27ddc5e9c7c448d9fc11a3561601d35.jsonl",
+      "snapshot_bytes": 148364,
+      "snapshot_sha256": "00b901b348f8e36bda736e538c447e0d4cd17a20775c19faed895834a7eb21f6",
+      "incomplete_tail_excluded": false,
+      "captured_file": null,
+      "captured_events": 0
+    },
+    {
+      "source_segment": "recognition.jsonl",
+      "snapshot_bytes": 536356,
+      "snapshot_sha256": "706e4a5a484f45a763bc982dd11d0e68c24739606e8e3d91e16e00e019244ba9",
+      "incomplete_tail_excluded": false,
+      "captured_file": "segment-002.jsonl",
+      "captured_events": 416
+    }
+  ],
+  "unmatched_window_request_events": 0,
+  "note": "Matched original complete JSONL lines only; source hashes describe the read snapshot, not a later active file."
+}

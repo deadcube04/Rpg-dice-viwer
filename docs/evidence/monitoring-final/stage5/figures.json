@@ -1,0 +1,146 @@
+{
+  "figure_version": "monitoring-figures-v1",
+  "latency": {
+    "reference": {
+      "n": 100,
+      "status": "ok",
+      "q1_ms": 326.43127502524294,
+      "q3_ms": 437.02532499446534,
+      "median_ms": 372.60120001155883,
+      "p95_ms": 850.0992000335827,
+      "lower_fence_ms": 160.54020007140934,
+      "upper_fence_ms": 602.9163999482989,
+      "whislo_ms": 225.35569994943216,
+      "whishi_ms": 518.2794000138529,
+      "fliers": [
+        632.6233999570832,
+        669.4078000145964,
+        698.798600002192,
+        706.3257999834605,
+        709.9956999882124,
+        848.7331999931484,
+        850.0992000335827,
+        862.8720000269823,
+        882.2176999528892,
+        892.5099999760278,
+        3322.8320000343956,
+        5012.560599949211
+      ],
+      "outlier_count": 12,
+      "min_ms": 225.35569994943216,
+      "max_ms": 5012.560599949211,
+      "kde_status": "estimated",
+      "kde_factor": 0.3981071705534972,
+      "kde_bandwidth_ms": 222.88197502143487,
+      "kde_evaluation_range_ms": [
+        225.35569994943216,
+        5012.560599949211
+      ]
+    },
+    "production": {
+      "n": 100,
+      "status": "ok",
+      "q1_ms": 345.6291500333464,
+      "q3_ms": 474.86654997919686,
+      "median_ms": 382.4851000099443,
+      "p95_ms": 3454.20550002018,
+      "lower_fence_ms": 151.77305011457065,
+      "upper_fence_ms": 668.7226498979726,
+      "whislo_ms": 238.83380001643673,
+      "whishi_ms": 641.2323999684304,
+      "fliers": [
+        766.3049999973737,
+        775.4064999753609,
+        799.5443000108935,
+        801.3345999643207,
+        801.7637000302784,
+        811.4000000059605,
+        903.2929000095464,
+        940.0318000116386,
+        2133.359300030861,
+        3366.624500020407,
+        3454.20550002018,
+        3743.8025000155903,
+        3824.526199954562,
+        3939.7214999771677,
+        3971.888000029139,
+        4131.351499992888
+      ],
+      "outlier_count": 16,
+      "min_ms": 238.83380001643673,
+      "max_ms": 4131.351499992888,
+      "kde_status": "estimated",
+      "kde_factor": 0.3981071705534972,
+      "kde_bandwidth_ms": 352.0288383782031,
+      "kde_evaluation_range_ms": [
+        238.83380001643673,
+        4131.351499992888
+      ]
+    }
+  },
+  "latency_population": "measured_complete_http_responses_all_statuses",
+  "warmup_excluded": 2,
+  "boxplot": {
+    "whisker_rule": "extreme_observations_inside_q1_q3_plus_minus_1.5_iqr",
+    "quartiles_source": "approved_statistical_core",
+    "outliers_removed": false
+  },
+  "violin": {
+    "bw_method": "scott",
+    "points": 512,
+    "width_normalization": "each_violin_peak",
+    "scatter_seed": 42,
+    "evaluation_support": "observed_minimum_to_maximum; no_negative_durations",
+    "fallback": "points_and_median_for_constant_or_insufficient_samples"
+  },
+  "central_panel": {
+    "ylim_ms": [
+      0,
+      1000.0
+    ],
+    "purpose": "visual_zoom_only; full_range_panel_keeps_every_observation"
+  },
+  "input_ks": {
+    "distance": 0.28,
+    "at_value": 0.679933969636161,
+    "n_reference": 100,
+    "n_production": 100
+  },
+  "output_psi": {
+    "psi": 0.16523274481325273,
+    "alpha": 0.5,
+    "categories": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "reference_counts": [
+      2,
+      91,
+      5,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "production_counts": [
+      10,
+      79,
+      8,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

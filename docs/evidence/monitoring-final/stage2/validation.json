@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "stage": 2,
+  "status": "awaiting_manual_validation",
+  "stage1_user_validation": "ok, continue",
+  "stage3_started": false,
+  "new_tests_created_or_executed": false,
+  "reference_plan": {
+    "planned": 100,
+    "unique": 100,
+    "same_order_and_ids_as_frozen_manifest": true,
+    "sent_attempts": 0
+  },
+  "production_plan": {
+    "planned": 100,
+    "unique": 100,
+    "same_order_and_ids_as_frozen_manifest": true,
+    "sent_attempts": 0
+  },
+  "preview": {
+    "attempts": 7,
+    "responses": 7,
+    "measured": 6,
+    "warmup": 1,
+    "identities_match_frozen_plan": true,
+    "status_counts": {
+      "200": 5,
+      "404": 1
+    },
+    "client_errors": {},
+    "coverage": {
+      "selection": "all",
+      "manifest_unique_inputs": 6,
+      "attempted_unique_inputs": 6,
+      "sent_unique_inputs": 6,
+      "complete_response_unique_inputs": 6,
+      "all_manifest_inputs_attempted": true,
+      "all_manifest_inputs_sent": true,
+      "all_manifest_inputs_with_complete_response": true
+    },
+    "server_request_count": 7,
+    "server_unique_requests": 7,
+    "server_all_cpu": true,
+    "server_http_observation_v2": true,
+    "client_contract_vs_server_output_match": true,
+    "percentiles_match_nearest_rank": true
+  },
+  "timeout": {
+    "schema_version": 2,
+    "collector_version": "client-http-body-read-v2",
+    "complete": true,
+    "plan_only": false,
+    "measured_attempts": 1,
+    "warmup_attempts": 0,
+    "http_status_counts": {},
+    "client_error_counts": {
+      "timeout": 1
+    },
+    "sent_attempts": 1,
+    "http_responses": 0,
+    "complete_http_responses": 0,
+    "contract_responses": 0,
+    "non_contract_complete_responses": 0,
+    "timeout_attempts": 1,
+    "transport_error_attempts": 0,
+    "invalid_json_attempts": 0,
+    "http_429_responses": 0,
+    "http_5xx_responses": 0,
+    "latency_population": "measured_complete_http_responses_all_statuses",
+    "latency_samples": 0,
+    "latency_ms": {
+      "p50": null,
+      "p90": null,
+      "p95": null,
+      "p99": null
+    },
+    "percentile_method": "nearest_rank",
+    "latency_by_http_status": {},
+    "failure_duration_ms": {
+      "samples": 1,
+      "method": "nearest_rank",
+      "values_ms": {
+        "p50": 15.409099985845387,
+        "p90": 15.409099985845387,
+        "p95": 15.409099985845387,
+        "p99": 15.409099985845387
+      }
+    },
+    "coverage": {
+      "selection": "random",
+      "manifest_unique_inputs": 2,
+      "attempted_unique_inputs": 1,
+      "sent_unique_inputs": 1,
+      "complete_response_unique_inputs": 0,
+      "all_manifest_inputs_attempted": false,
+      "all_manifest_inputs_sent": false,
+      "all_manifest_inputs_with_complete_response": false
+    },
+    "run_wall_seconds": 0.023141600016970187,
+    "failed_attempts_including_warmup": 1
+  },
+  "random_preview": {
+    "http_status_counts": {
+      "404": 3
+    },
+    "selection": "random"
+  },
+  "history_preservation": {
+    "original_tracked_log_sha256": "00b901b348f8e36bda736e538c447e0d4cd17a20775c19faed895834a7eb21f6",
+    "identical_archived_segment": "logs/recognition/dice-observability/recognition.20261118T210200.124548Z.e27ddc5e9c7c448d9fc11a3561601d35.jsonl",
+    "active_log": "logs/recognition/dice-observability/recognition.jsonl"
+  }
+}

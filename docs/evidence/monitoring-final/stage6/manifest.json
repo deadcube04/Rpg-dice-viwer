@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "stage": 6,
+  "files": {
+    "inspection.json": "4825145caef7cd465f95b1ddca9c12c2146414f5f9d2ef19429bc036d4d8627f"
+  },
+  "source_files": {
+    "src/dice_viewer/monitoring/dashboard.py": "325c3c9176e8b097917e4b01299f3946c3ccd0c3478003aff6ba3ca2040a5bd2",
+    "dashboard/monitoring.py": "6796757c1fa2ca78fe6edf2a4cd76a10957f8e56f13ba64f3ccceb3f35459300",
+    "dashboard/pyproject.toml": "f6d23f42907fa8cd93d167772f43e244ef57bf80eaa91cf297f5f11f12650cf2",
+    "dashboard/uv.lock": "f84b40435ee77be019ca2016cb355336bc53eaf6a8f17bcfdeb44e84b65827b5",
+    "dashboard/packages/final-v1.json": "7e16d3547414414219584d529bfb28ef7296e8adb28fb49fa26400e7a902f394",
+    ".streamlit/config.toml": "f3ed25a3cf3c399b66d4f7664bf6a18d451b30f2816175ccfd5838d93842e5d3",
+    "tools/dashboard.py": "ada16596b2f0c647bbc9d620f64a855dc0e4bdbee1def411b0d98c0321e3042c",
+    "docs/reports/monitoring-final/ETAPA6_DASHBOARD.md": "505a579960a613545e9234f386dbf41efda6c88ca930a929c9867c8b7c87f1a5"
+  },
+  "manual_validation": "pending",
+  "stage7_authorized": false,
+  "note": "Integrity record, not a signature or manual approval. Excludes itself."
+}

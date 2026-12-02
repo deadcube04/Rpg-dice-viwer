@@ -1,0 +1,10 @@
+{
+  "schema_version": 2,
+  "collector_version": "client-http-body-read-v2",
+  "complete": false,
+  "plan_only": true,
+  "planned_measured_attempts": 100,
+  "planned_warmup_attempts": 1,
+  "sent_attempts": 0,
+  "planned_unique_inputs": 100
+}

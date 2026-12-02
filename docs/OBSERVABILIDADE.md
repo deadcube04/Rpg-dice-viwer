@@ -1,8 +1,19 @@
 # Observabilidade MLOps — RPG Dice Viewer
 
+Atualização da entrega final: o cliente de carga atual usa schema 2, salva
+plan.json/responses.jsonl e oferece cobertura sem reposição e --plan-only.
+Timeouts têm failure_duration_ms; latency_ms contém somente corpos HTTP
+completos. As capturas antigas deste guia permanecem no schema 1. Veja o
+[resultado e validação da etapa 2](reports/monitoring-final/ETAPA2_GERADOR_CARGA.md).
+
+A coleta final de 100+100 está preservada, e o núcleo offline de latência,
+KS e PSI está implementado. Veja o [resultado e a validação da etapa 4](reports/monitoring-final/ETAPA4_ESTATISTICAS.md).
+O [relatório breve com gráficos](reports/monitoring-final/RELATORIO_FINAL_MLOPS.md) está disponível.
+O [dashboard da etapa 6](reports/monitoring-final/ETAPA6_DASHBOARD.md) foi aprovado. O [manual consolidado](MANUAL_ENTREGA_FINAL_MLOPS.md) reúne os comandos atuais de coleta, análise, figuras, painel e reprodução pelo GitHub. A [etapa 7](reports/monitoring-final/ETAPA7_ORGANIZACAO_GITHUB.md) aguarda validação manual antes da conferência final.
+
 Esta entrega instrumenta a V1 mantendo os pesos, política, limiares, CPU padrão
 e contrato público de POST /v1/recognize. Não implementa treinamento, retreino,
-modelos novos, dashboards, alertas de drift ou serviço externo de logs.
+modelos novos, alertas de drift ou serviço externo de logs. O dashboard local apresenta a análise offline da entrega final.
 
 A [justificativa de negócio/CRISP-DM](ENTENDIMENTO_DO_NEGOCIO.md) explica por
 que cada variável foi escolhida. Para acompanhar o rastro ao vivo com dois
@@ -136,7 +147,8 @@ Definições exatas: [Etapa 3](OBSERVABILIDADE_ETAPA3.md).
 
 | Campo | Unidade e escopo |
 | --- | --- |
-| attempts.jsonl: latency_ms | Milissegundos, rede cliente até leitura da resposta/erro; inclui respostas HTTP de erro e timeouts; exclui leitura/hash do arquivo, fila e escrita do cliente |
+| attempts.jsonl: latency_ms (schema 2) | Milissegundos, rede cliente até leitura completa do corpo HTTP, antes do parse; inclui respostas HTTP de erro completas, exclui timeouts, fila, leitura/hash do input e escrita |
+| attempts.jsonl: failure_duration_ms (schema 2) | Milissegundos até falha sem corpo completo; contabilizar separadamente de latência de resposta |
 | request: http_duration_ms | Milissegundos na fronteira ASGI completa até último corpo enviado, incluindo controles BentoML; exclui rede do cliente e escrita posterior do log |
 | request: worker_duration_ms | Milissegundos no worker, inclusive extração e trabalho até o resultado interno |
 | output.timings_ms | Tempos já definidos no contrato: decode, persist, detect, classify e total do worker |
@@ -277,12 +289,14 @@ Sem tráfego, razões podem ser indefinidas. rate/increase tratam resets de
 contador, mas o histórico depende de um coletor. Buckets são cumulativos,
 aproximam quantis e não substituem amostras individuais para boxplots/KS/PSI.
 
-## Dados para análises futuras: KS e PSI
+## Dados e análise offline: KS e PSI
 
 O JSONL guarda valores individuais de brilho, contraste, RGB, nitidez,
 dimensões, confiança e tempos, associados a versão, dispositivo e resultado.
-Isso permite montar referência/janela futura sem alterar o modelo. Não há
-cálculo de drift, alerta ou mudança automática de aceite nesta entrega.
+Isso permite montar referência/janela sem alterar o modelo. A entrega final
+calcula KS do brilho médio por imagem e PSI da contagem detectada sobre a
+coleta validada, usando `tools/analyze.py`. Os [métodos, resultados e comandos](reports/monitoring-final/ETAPA4_ESTATISTICAS.md)
+estão documentados; não há alerta automático ou mudança da política de aceite.
 
 Antes de comparar: selecionar mesma feature version e população, status=ok
 da extração, um registro por request; não duplicar eventos die/worker_completion.

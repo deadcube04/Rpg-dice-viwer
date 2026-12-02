@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "stage": 1,
+  "status": "awaiting_manual_validation",
+  "source_directory": "data/monitoring/final-v1",
+  "source_freeze_sha256": "b9a363cea31f3fe54aaf4c5cc0b6ae907afc44d031922f41e2b09adca15426bd",
+  "files": {
+    "protocol.json": "6426fd52d8950267c343cb7df8fd01bb94824ea1e697fb8015e0d995d6ad53f4",
+    "reference.json": "0fd4fc2fada9a717a5258c494d3cff1bfce3886d2ae6737d8d23f583712f9a70",
+    "production.json": "a102c4dc558f8fe9f05d9474d47d56d0fd1e00ed450d20cb4eafd919661f2537",
+    "reference-load.json": "1d5ebf7696dd3f0b0fac2287a03bdb2dc429a09ff6099929b933e88287483e3b",
+    "production-load.json": "5cda0a1280589d02dd244c9e75571d885dae079f7a5ef76630334ddadcc4147e",
+    "summary.json": "841ea1d71295b8c92a859859e756f70ac38026efeba78687cb3c47103a371a18",
+    "data-freeze.json": "b9a363cea31f3fe54aaf4c5cc0b6ae907afc44d031922f41e2b09adca15426bd"
+  },
+  "note": "Metadata-only copies. Load-manifest paths are relative to source_directory, not this evidence directory. Images and local review gallery remain in source_directory."
+}

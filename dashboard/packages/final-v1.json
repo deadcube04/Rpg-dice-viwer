@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "kind": "monitoring-dashboard-package",
+  "collection": "docs/evidence/monitoring-final/stage3",
+  "analysis": "docs/evidence/monitoring-final/stage4"
+}

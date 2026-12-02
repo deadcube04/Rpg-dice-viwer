@@ -1,0 +1,38 @@
+{
+  "schema_version": 2,
+  "attempts": [
+    {
+      "schema_version": 2,
+      "collector_version": "client-http-body-read-v2",
+      "run_id": "40c4ba8c360740468fc791f50894fe6e",
+      "dataset_id": "stage2-random-preview",
+      "phase": "measured",
+      "sequence": 0,
+      "input_id": "4d36330b54bd6d41910841eb15c19ecf43e993c902b3bb2dcd12c613723df791",
+      "manifest_sequence": 2,
+      "input_sha256": "4d36330b54bd6d41910841eb15c19ecf43e993c902b3bb2dcd12c613723df791"
+    },
+    {
+      "schema_version": 2,
+      "collector_version": "client-http-body-read-v2",
+      "run_id": "40c4ba8c360740468fc791f50894fe6e",
+      "dataset_id": "stage2-random-preview",
+      "phase": "measured",
+      "sequence": 1,
+      "input_id": "4d36330b54bd6d41910841eb15c19ecf43e993c902b3bb2dcd12c613723df791",
+      "manifest_sequence": 2,
+      "input_sha256": "4d36330b54bd6d41910841eb15c19ecf43e993c902b3bb2dcd12c613723df791"
+    },
+    {
+      "schema_version": 2,
+      "collector_version": "client-http-body-read-v2",
+      "run_id": "40c4ba8c360740468fc791f50894fe6e",
+      "dataset_id": "stage2-random-preview",
+      "phase": "measured",
+      "sequence": 2,
+      "input_id": "dc2f6140bc631ac4a22213c0f6a48ffac3bc4d431d2e312c06cdb7e0dab7c463",
+      "manifest_sequence": 1,
+      "input_sha256": "dc2f6140bc631ac4a22213c0f6a48ffac3bc4d431d2e312c06cdb7e0dab7c463"
+    }
+  ]
+}

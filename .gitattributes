@@ -6,5 +6,9 @@
 *.json text eol=lf
 *.jsonl text eol=lf
 *.prom text eol=lf
+*.csv text eol=lf
+*.lock text eol=lf
 justfile text eol=lf
 models/v1-initial-20261117-r3/model.tar.gz.part* -text
+# Preserve exact bytes, including original SVG line endings, for audit hashes.
+docs/evidence/monitoring-final/** -text

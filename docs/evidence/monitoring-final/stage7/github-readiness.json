@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "stage": 7,
+  "delivery": "github_repository",
+  "created_at_utc": "2026-11-26T16:15:21.842274+00:00",
+  "status": "locally_verified_pending_manual_validation",
+  "manual_validation": "pending",
+  "stage8_authorized": false,
+  "isolated_tree": {
+    "source": "tracked and new non-ignored working-tree files; no git history mutation",
+    "ignored_data_or_original_venv_copied": false,
+    "package_envs_restored_from_locks": true,
+    "dependency_installation": "offline uv cache"
+  },
+  "checks": {
+    "collection_reconciled": true,
+    "analysis_observations": 200,
+    "analysis_reproduces": true,
+    "analysis_source_matches": true,
+    "figures_verified_and_regenerated": 4,
+    "dashboard_status": "ok",
+    "dashboard_download_files": 6,
+    "model_restored_from_versioned_parts": true,
+    "scientific_overlay_verified": true,
+    "primary_markdown_links_missing": [],
+    "git_filter_checked_files": 70,
+    "git_filter_changed_files": []
+  },
+  "source_sha256": {
+    "README.md": "3952337c5a01ac37c93937584dc35485b6f0c846e4bf149d774fdfceacf4f4a7",
+    "docs/MANUAL_ENTREGA_FINAL_MLOPS.md": "b907ae4edab7ca03dc7ac98f34d8e3e2a1acfb969beef6aae01b33c3db921e13",
+    "justfile": "00f0f8660eef44f1457821b79810b2390d9b6e96739f32549ac8f14827441268",
+    ".gitattributes": "4ef6bf803af221f595188f3472863eae231ef4a8b8cb8058d5ee97174b3fc2c2",
+    ".gitignore": "465a395406fff5704a81b15c5551419bbecac500ff3f7e5c63bb892a49c6e578",
+    ".bentoignore": "7a154471e2499df2838a194505101861424fa99363176083e716584708c11885"
+  },
+  "remote_updated": false,
+  "git_index_or_history_changed": false,
+  "new_inference_requests_sent": 0,
+  "limitations": [
+    "New collection of the same 200 PNG inputs requires original local images and provenance artifacts.",
+    "Remote repository must receive these working-tree changes before a true fresh clone can use them.",
+    "The live Docker API was not restarted during this cleanup."
+  ]
+}

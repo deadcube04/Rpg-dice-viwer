@@ -1,0 +1,65 @@
+{
+  "schema_version": 2,
+  "collector_version": "client-http-body-read-v2",
+  "complete": true,
+  "plan_only": false,
+  "measured_attempts": 3,
+  "warmup_attempts": 0,
+  "http_status_counts": {
+    "404": 3
+  },
+  "client_error_counts": {},
+  "sent_attempts": 3,
+  "http_responses": 3,
+  "complete_http_responses": 3,
+  "contract_responses": 3,
+  "non_contract_complete_responses": 0,
+  "timeout_attempts": 0,
+  "transport_error_attempts": 0,
+  "invalid_json_attempts": 0,
+  "http_429_responses": 0,
+  "http_5xx_responses": 0,
+  "latency_population": "measured_complete_http_responses_all_statuses",
+  "latency_samples": 3,
+  "latency_ms": {
+    "p50": 154.4387000030838,
+    "p90": 168.20999997435138,
+    "p95": 168.20999997435138,
+    "p99": 168.20999997435138
+  },
+  "percentile_method": "nearest_rank",
+  "latency_by_http_status": {
+    "404": {
+      "samples": 3,
+      "method": "nearest_rank",
+      "values_ms": {
+        "p50": 154.4387000030838,
+        "p90": 168.20999997435138,
+        "p95": 168.20999997435138,
+        "p99": 168.20999997435138
+      }
+    }
+  },
+  "failure_duration_ms": {
+    "samples": 0,
+    "method": "nearest_rank",
+    "values_ms": {
+      "p50": null,
+      "p90": null,
+      "p95": null,
+      "p99": null
+    }
+  },
+  "coverage": {
+    "selection": "random",
+    "manifest_unique_inputs": 2,
+    "attempted_unique_inputs": 2,
+    "sent_unique_inputs": 2,
+    "complete_response_unique_inputs": 2,
+    "all_manifest_inputs_attempted": true,
+    "all_manifest_inputs_sent": true,
+    "all_manifest_inputs_with_complete_response": true
+  },
+  "run_wall_seconds": 0.4637876999913715,
+  "failed_attempts_including_warmup": 0
+}

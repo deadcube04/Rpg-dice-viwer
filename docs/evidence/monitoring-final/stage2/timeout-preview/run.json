@@ -1,0 +1,44 @@
+{
+  "schema_version": 2,
+  "collector_version": "client-http-body-read-v2",
+  "run_id": "f9657b19889c424cba0a7a34dbaa8332",
+  "dataset_id": "stage2-timeout-preview",
+  "selection": "random",
+  "created_at_utc": "2026-11-24T01:49:53.603478+00:00",
+  "target": "http://127.0.0.1:25000/v1/recognize",
+  "seed": 42,
+  "requests": 1,
+  "warmup": 0,
+  "concurrency": 1,
+  "timeout_seconds": 0.001,
+  "timeout_scope": "socket_io_not_total_deadline",
+  "input_manifest_sha256": "77b13424606146b67f9c5f265802d5266556f5417cf507a823116c43e2b6be75",
+  "inputs": [
+    {
+      "sha256": "4d36330b54bd6d41910841eb15c19ecf43e993c902b3bb2dcd12c613723df791",
+      "bytes": 775,
+      "content_type": "image/png",
+      "input_id": "4d36330b54bd6d41910841eb15c19ecf43e993c902b3bb2dcd12c613723df791",
+      "manifest_sequence": 2
+    },
+    {
+      "sha256": "dc2f6140bc631ac4a22213c0f6a48ffac3bc4d431d2e312c06cdb7e0dab7c463",
+      "bytes": 1271,
+      "content_type": "image/png",
+      "input_id": "dc2f6140bc631ac4a22213c0f6a48ffac3bc4d431d2e312c06cdb7e0dab7c463",
+      "manifest_sequence": 1
+    }
+  ],
+  "python": "3.11.9",
+  "retries": 0,
+  "redirects": false,
+  "expected_device": null,
+  "device_verified_by_client": false,
+  "plan_only": false,
+  "latency_scope": "send_until_body_read_before_parse",
+  "response_storage": "complete_known_contract_only; other bodies omitted with hash/status",
+  "source_sha256": {
+    "load.py": "47a3efe42fa43f92c01e4d143d2c97b4acac323f2c22c57c59dec7ba68213f2e",
+    "load_response.py": "bb4820f3e41dd3cc492f4a4d59213508a40663bf3e4529a22547136523ff3090"
+  }
+}

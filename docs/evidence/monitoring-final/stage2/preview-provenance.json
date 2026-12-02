@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "purpose": "Stage 2 operational preview only; excluded from final reference/production collection",
+  "reference_count": 3,
+  "production_count": 3,
+  "records": [
+    {
+      "input_id": "aaea3a07c46b700ba7ba30b0",
+      "source_dataset_id": "reference",
+      "source_sequence": 1,
+      "sha256": "d1f9bc91ca5995e901317f97e553e50aae9f8fe2f3a30976b00dadeae2519d7c"
+    },
+    {
+      "input_id": "98a23ebb1e8ec894c15fa3dc",
+      "source_dataset_id": "reference",
+      "source_sequence": 2,
+      "sha256": "3faadc40aef083615b41e1a21046f2a2c678a09521d67420bada99ef06e770a9"
+    },
+    {
+      "input_id": "89583242d42bea4ec0c335cd",
+      "source_dataset_id": "reference",
+      "source_sequence": 3,
+      "sha256": "8443453dfc14ff2024a4493c571ffa13eee431f618a0349f8dde896ed5b60b7f"
+    },
+    {
+      "input_id": "e0665829aa998d52e7e7e21c",
+      "source_dataset_id": "production",
+      "source_sequence": 1,
+      "sha256": "bb273499000741a509faea61e03abcecc6ccf773f5429d981c792593e172a668"
+    },
+    {
+      "input_id": "1432e1fc42c3894f1ef6545d",
+      "source_dataset_id": "production",
+      "source_sequence": 2,
+      "sha256": "742f3f293a290465ea4023d38224377d3fc962fc9d19b796d1329d0ed8ca41fe"
+    },
+    {
+      "input_id": "d4cfd95409b3fb198663c18d",
+      "source_dataset_id": "production",
+      "source_sequence": 3,
+      "sha256": "bed842a46a46857770b0643ae5cf4fe546cef052165492cd6ae3734b35a7d51b"
+    }
+  ],
+  "manual_stage1_approval": {
+    "date": "2026-11-23",
+    "user_message": "ok, continue"
+  },
+  "stage2_manual_validation": "pending",
+  "stage3_authorized": false
+}

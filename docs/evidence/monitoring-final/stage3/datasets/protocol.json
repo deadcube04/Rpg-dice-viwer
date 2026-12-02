@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "protocol_id": "monitoring-final-v1",
+  "seed": 42,
+  "images_per_dataset": 100,
+  "selection_version": "sha256-group-round-robin-v1",
+  "selection_description": "Visit every group in seeded SHA-256 order; choose one unused image per group per round, with seeded SHA-256 image order; reject duplicate byte or source pixel hashes. Selection uses no model outputs.",
+  "dataset_version": "v1-20261117-7b23477513de",
+  "dataset_root": "data/datasets/v1-20261117-7b23477513de",
+  "training_run_id": "v1-e1-20261117T175200Z",
+  "training_view_root": "reports/training/v1-e1-20261117T175200Z/detector-data",
+  "release_id": "v1-initial-20261117-r3",
+  "output": "data/monitoring/final-v1",
+  "transformations": [],
+  "source_files": {
+    "train_split": {
+      "path": "data/datasets/v1-20261117-7b23477513de/splits/train.jsonl",
+      "sha256": "14b6f00ad7243c0e4f9305a9d78ccb11f85145e440fd9d7c56d5297eee6f7216"
+    },
+    "val_split": {
+      "path": "data/datasets/v1-20261117-7b23477513de/splits/val.jsonl",
+      "sha256": "d9c4fd8e341a697ab7d5624c4fdd6922948dbfff0f299fb84fc042805aa7df25"
+    },
+    "training_run": {
+      "path": "reports/training/v1-e1-20261117T175200Z/run.json",
+      "sha256": "1ee80ec60ab14e5fcbc702e6f65dcf687f724eb323000ac62eeb7ad92e5c857f"
+    },
+    "training_view": {
+      "path": "reports/training/v1-e1-20261117T175200Z/detector-data-view.json",
+      "sha256": "1b7d1ae486a972432c89c16eb6df88b7e9cedd71aec0400a1609605dd0ded34a"
+    },
+    "training_dataset_config": {
+      "path": "reports/training/v1-e1-20261117T175200Z/detector-data/dataset.yaml",
+      "sha256": "1f242e2694fae9b6ff2ce080064d47d75c6a2fab065477b82fcc6e774bb1a15f"
+    },
+    "release": {
+      "path": "releases/v1-initial-20261117-r3/RELEASE.json",
+      "sha256": "ebdced78f7bc3847261794bbe6abf0f8eed9e5a08304e7d9d964dcab15d9e4ac"
+    },
+    "release_pointer": {
+      "path": "models/v1-initial-20261117-r3/manifest.json",
+      "sha256": "ee08003a746d513d15b1c3e5f2a88684ed40891e7eb0cf3a9a62570864ddb651"
+    },
+    "dataset_approval": {
+      "path": "data/preparation/dataset-approval.json",
+      "sha256": "d4e1a9e1825068f023f8d642015b5bde58853e3462b4ec52168a05c9eb218553"
+    }
+  },
+  "input_variable": {
+    "event": "request",
+    "field": "input.image_features.brightness_mean",
+    "type": "continuous",
+    "method": "two_sample_ks_distance",
+    "feature_version": "rgb256-bilinear-bt601-lap4-v1",
+    "unit": "one_canonical_request_per_image",
+    "p_value": false
+  },
+  "output_variable": {
+    "event": "request",
+    "field": "output.dices_count",
+    "type": "categorical_small_integer",
+    "method": "psi",
+    "categories": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "smoothing": "add_alpha_to_counts_then_normalize",
+    "alpha": 0.5,
+    "log_base": "natural"
+  },
+  "latency": {
+    "field": "latency_ms",
+    "unit": "ms",
+    "boundary": "client_send_until_complete_response_body_before_json_parse",
+    "percentiles": {
+      "method": "nearest_rank",
+      "values": [
+        90,
+        95,
+        99
+      ]
+    },
+    "quartiles": "linear_interpolation",
+    "median": "arithmetic",
+    "warmup_included": false
+  },
+  "planned_collection": {
+    "endpoint": "/v1/recognize",
+    "device": "cpu",
+    "concurrency": 1,
+    "requests_per_dataset": 100,
+    "warmup_per_dataset": 1,
+    "timeout_seconds": 45,
+    "retries": 0,
+    "selection": "all_without_replacement",
+    "order": [
+      "reference",
+      "production"
+    ],
+    "supplementation": "Preserve failures and record any explicit supplementary run; first complete canonical response per image for drift."
+  },
+  "production_simulation": "Replay 100 validation scenes with unchanged prepared bytes; not newly observed production traffic.",
+  "human_validation": "pending",
+  "next_stage_authorized": false,
+  "licensing": {
+    "status": "local_reuse_only_no_publication_performed",
+    "declarations_document": "docs/plans/ARQUITETURA_V1_RECONHECIMENTO_DADOS_RPG.md#1115-proveniência-e-licenças-declaradas",
+    "roboflow_declaration": "CC BY 4.0 in original metadata, as recorded by project documentation",
+    "other_sources_declaration": "CC BY-SA 4.0 provisionally declared in original README, as recorded by project documentation",
+    "redistribution": "Preserve original credits and confirm source-specific terms before public redistribution; no new license is assigned to this package."
+  },
+  "limitations": [
+    "Validation replay is a proxy for production, not a fresh or independent generalization evaluation.",
+    "The group-balanced subset intentionally favors group diversity over preserving original image frequencies.",
+    "Images within a group can be related; 100 images are not 100 independent capture groups.",
+    "The available train/val pools contain single-die scenes; they do not represent the full multi-die workload.",
+    "A constant or low-variation detected-count distribution is a valid possible result; no drift is required.",
+    "Labels shown in the review are dataset annotations, not fresh predictions.",
+    "No E2 images are selected or decoded; existing train/val partition provenance is reused.",
+    "Human visual validation is required before load-generator work or new inference."
+  ]
+}

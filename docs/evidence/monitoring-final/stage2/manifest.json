@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "stage": 2,
+  "status": "awaiting_manual_validation",
+  "stage3_authorized": false,
+  "release_id": "v1-initial-20261117-r3",
+  "source_files": {
+    "src/dice_viewer/recognition/load.py": "47a3efe42fa43f92c01e4d143d2c97b4acac323f2c22c57c59dec7ba68213f2e",
+    "src/dice_viewer/recognition/load_response.py": "bb4820f3e41dd3cc492f4a4d59213508a40663bf3e4529a22547136523ff3090",
+    "tools/load.py": "a12f7889ea717301d8c97ccea0a58480562976cad4c9bea82dff75377747735c",
+    "tools/observe.py": "b219d92fa29a32e447ac629b9e96b2e3f7fa9d9f4e7768e395c93337e827dd25"
+  },
+  "evidence_files": {
+    "preview-input-manifest.json": "2d7493fcf0a2b87f40cfc1a257fab432a2e3b67f33f076915dd082a80a3671cc",
+    "preview-live/attempts.jsonl": "b40fc23446044db265423e5839464ac68fc9a1a762fadff1aadf877bbefa19bf",
+    "preview-live/plan.json": "941117dcaffbc7717b60803574a58008e75c685a400e8457f09f45f76ad88a45",
+    "preview-live/responses.jsonl": "75574bf3a0fd3ca8973dc2a59a10c58837964984a35b45b2370d33e17e55f50e",
+    "preview-live/run.json": "d0d997dfba93820789662e5fd12163454571e31fa912a26edb6f7992081aaee2",
+    "preview-live/summary.json": "7f3eec819135afb211eed102ff8a634fd5aade318dcba798063a9b6ef5e36908",
+    "preview-provenance.json": "2a0b66d860d17f5fc95d178aa61400b4fad59ffb3ab869e0ad858a450d429e05",
+    "production-plan/plan.json": "fdc713b5ca8562804abb6fd21d47015536a8ff4cad9f97ff57e63c5299a4dc62",
+    "production-plan/run.json": "909d1cd77f7e6a77a55172da92f3544b1a0ea357e51231d761c7d1460a9e8f01",
+    "production-plan/summary.json": "d524ecdb9cb2599faf512d364dcad209552b1b00292cd6a70645479036b1a106",
+    "random-preview/attempts.jsonl": "946ee6004583b92ff55eff783c6a2ebd459a8751339beecc1524bc8ca1001780",
+    "random-preview/plan.json": "4cdaea587d3cba3612b23317154705ae459d269ac84ba2b9e42c2f5c54c35a08",
+    "random-preview/responses.jsonl": "491a93fbc893089fad2a147ccd161fa2c907a8b58b5adef33e33b960573cc282",
+    "random-preview/run.json": "21b982a731a036b60f805ffed50958f00e8c2475d87e03ba1ac7c2a4026ef031",
+    "random-preview/summary.json": "2aef04c888c96ab04ca89193be4be90a58d0fced560aaf1feaa4fa8c27da0549",
+    "README.md": "4276c0ec5b3720304928e5480017640ac0629140b92efb044dcc1173d314780b",
+    "reference-plan/plan.json": "603f8d596864a6e4b7c95d8e01c4f8b9c6e5a2599b77e529fda67bbb6c68ca41",
+    "reference-plan/run.json": "d33663feed658823a2e79c1dff7f49596e0c32acd5343306b42264c5c4c974a1",
+    "reference-plan/summary.json": "d524ecdb9cb2599faf512d364dcad209552b1b00292cd6a70645479036b1a106",
+    "server-preview.jsonl": "6b3e81afb7809f343148f5d9c21c5a55605f40435f06c2d37bcff4c2bc412e91",
+    "timeout-preview/attempts.jsonl": "e66f83a7a2ad427c60936046ba32638168132cded578e620b35baf55bf92fac6",
+    "timeout-preview/plan.json": "b6f85013b494d85337ec32009b0276870fbad6faf283b2cb923174bf15c0c14f",
+    "timeout-preview/responses.jsonl": "f05f18fb37d9f8b7183f418acbe2072323f1052fe0dbe0763a78c3ae9cb3506f",
+    "timeout-preview/run.json": "c0687f7bc811af3a24ae234b0f3d6942be8e5a4ad23beaf19de78494e94de942",
+    "timeout-preview/summary.json": "4c8282516eb2e8ee2aac188b060c8c9d632c73a620f8a55cd3ef801c81e0ee18",
+    "validation.json": "c8045393210754c548b06cca7d2e94a347eb29a6e6158f6854ae874ef5cea0d0"
+  },
+  "note": "Read-only capture of preliminary runs. Full 100+100 cohorts were only planned, not sent. The manifest excludes itself."
+}
